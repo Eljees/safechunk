@@ -167,8 +167,8 @@
         "format": "html"
       },
       "expected": [
-        "abc&lt;",
-        "de",
+        "abc",
+        "&lt;de",
         "&quot;",
         "fg"
       ]
