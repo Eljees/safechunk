@@ -148,6 +148,32 @@
       ]
     },
     {
+      "id": "html_nested_b_i_tags",
+      "input": {
+        "text": "<b><i>one two</i></b>",
+        "max_size": 17,
+        "format": "html"
+      },
+      "expected": [
+        "<b><i>one</i></b>",
+        "<b><i>two</i></b>"
+      ]
+    },
+    {
+      "id": "html_lt_quot_entities_not_split",
+      "input": {
+        "text": "abc&lt;de&quot;fg",
+        "max_size": 6,
+        "format": "html"
+      },
+      "expected": [
+        "abc",
+        "&lt;de",
+        "&quot;",
+        "fg"
+      ]
+    },
+    {
       "id": "error_max_size_zero",
       "input": {
         "text": "hi",
